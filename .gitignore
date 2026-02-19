@@ -1,0 +1,8 @@
+# compiled output
+/dist
+/node_modules
+/build
+
+
+./mediasoup-client/dist
+./mediasoup-client/node_modules
